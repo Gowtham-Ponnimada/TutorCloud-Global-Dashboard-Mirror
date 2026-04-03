@@ -129,8 +129,8 @@ UAE_CSS = """
 
 # ─── DB connection params ─────────────────────────────────────────────────────
 _DB_PARAMS = dict(
-    host="", dbname="tutorcloud_db",
-    user="tutorcloud_admin", password=""
+    host="localhost", dbname="tutorcloud_db",
+    user="tutorcloud_admin", password="TutorCloud2024!Secure"
 )
 
 

@@ -15,11 +15,11 @@ import threading
 # ============================================================================
 
 DB_CONFIG = {
-    'host': "",
+    'host': 'localhost',
     'port': 5432,
     'database': 'tutorcloud_db',
     'user': 'tutorcloud_admin',
-    'password': ""
+    'password': 'TutorCloud2024!Secure'
 }
 
 # ================================================================
