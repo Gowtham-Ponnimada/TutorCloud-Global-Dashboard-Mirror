@@ -1,0 +1,14 @@
+"""
+US dashboard renderer placeholder for 2024-2025 directory-only mode.
+Next step is to generate the full dashboard scaffold against us.dim_states,
+us.dim_districts, and us.dim_schools.
+"""
+
+def render_us_home():
+    raise NotImplementedError("US directory-only 2024-2025 data layer is ready. Renderer scaffold pending.")
+
+def render_us_state_dashboard():
+    raise NotImplementedError("US directory-only 2024-2025 data layer is ready. Renderer scaffold pending.")
+
+def render_us_analytics():
+    raise NotImplementedError("US directory-only 2024-2025 data layer is ready. Renderer scaffold pending.")
